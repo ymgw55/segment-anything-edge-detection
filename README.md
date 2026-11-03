@@ -174,8 +174,13 @@ See [6] for more details about boundary zero padding.
 The output result is generated in `output_${dataset}/exp${exp_num}/${data_split}`.
 
 # Evaluation
-We use [py-bsds500](https://github.com/Britefury/py-bsds500/tree/master) for edge detection. Some bugs have been fixed and ported to the `py-bsds500` directory.
-Compile the extension module with:
+We use [py-bsds500](https://github.com/Britefury/py-bsds500/tree/master) for edge detection. Our bug fixes and parallel evaluation script are provided as a patch. Set it up with:
+
+```bash
+./scripts/setup_py_bsds500.sh
+```
+
+Then compile the extension module with:
 
 ```bash
 cd py-bsds500
@@ -232,3 +237,7 @@ Jianmin Ji, and Yanyong Zhang. [EdgeCalib: Multi-Frame Weighted Edge Features fo
 # Contribution
 
 I may be slow to respond, but everyone is welcome to contribute. 
+
+# License
+
+[Apache License 2.0](LICENSE). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for third-party code.
