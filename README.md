@@ -6,7 +6,7 @@
 
 This repository provides code for performing edge detection using the Automatic Mask Generation (AMG) of the Segment Anything Model (SAM) [1]. Since the code used in the paper is not currently available to the public, this implementation is based on the descriptions provided in the paper.
 
-The image on the left is taken from the BSDS. The middle is the ground truth edge. The image on the right is the result of applying edge detection.
+The image on the left and the ground truth edge in the middle are taken from BSDS500 [2]. The image on the right is the result of applying edge detection.
 
 ---
 
